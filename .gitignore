@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+neXartWatch-Uhr.apk
+neXartWatch-Handy.apk
+*.apk
+.DS_Store
+# Signierschlüssel und Passwörter bleiben lokal
+keystores/
+*.jks
+*.keystore
+keystore.properties
